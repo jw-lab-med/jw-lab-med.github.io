@@ -1,0 +1,8 @@
+---
+import news from '../data/news.json';
+const { limit = news.length } = Astro.props;
+---
+<ol class="updates-timeline">{news.slice(0,limit).map(item=><li><time>{item.date}</time><div class="update-copy"><span class="update-category">{item.category}</span><h3><a href={item.href}>{item.title}<span aria-hidden="true"> ↗</span></a></h3><p>{item.summary}</p></div></li>)}</ol>
+<style>
+.updates-timeline{list-style:none;padding:0;margin:0}.updates-timeline li{display:grid;grid-template-columns:115px minmax(0,1fr);gap:30px;padding:28px 0;border-bottom:1px solid var(--line)}.updates-timeline li:first-child{padding-top:0}.updates-timeline time{font-size:.85rem;font-weight:700;color:var(--ink-soft);padding-top:5px}.update-copy{position:relative;padding-left:26px;border-left:2px solid #dce7e1}.update-copy:before{content:'';position:absolute;left:-5px;top:10px;width:8px;height:8px;border-radius:50%;background:var(--blue)}.update-category{display:inline-block;border-radius:5px;background:#e7f1eb;color:#216454;font-size:.68rem;font-weight:700;padding:3px 9px;margin-bottom:10px;letter-spacing:.04em}.update-copy h3{font-size:1.15rem;line-height:1.5;letter-spacing:-.015em}.update-copy h3 a{text-decoration:none}.update-copy h3 a:hover{color:var(--blue);text-decoration:underline}.update-copy h3 span{color:#9a683b;font-size:.85rem}.update-copy p{font-size:.9rem;line-height:1.8;color:var(--ink-soft);margin:8px 0 0}.update-copy a:focus-visible{outline:3px solid var(--blue);outline-offset:5px}@media(max-width:600px){.updates-timeline li{grid-template-columns:1fr;gap:10px;padding:24px 0}.update-copy{padding-left:20px}.updates-timeline time{font-size:.76rem}}
+</style>

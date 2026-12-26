@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsTimeline from '../components/NewsTimeline.astro';
+---
+<BaseLayout title="News · Jiawen Yao" description="Research updates, publications and milestones from Jiawen Yao.">
+<header class="news-header"><div class="container"><div class="breadcrumbs"><a href="/">Home</a> / News</div><p class="eyebrow">Updates & milestones</p><h1>News<span>.</span></h1><p class="lede">Selected updates from our research in medical AI and precision oncology.</p></div></header>
+<section class="section--tight"><div class="container news-layout"><aside><p class="eyebrow">Research in motion</p><p>Papers, collaborations, and progress — one milestone at a time.</p><a class="text-link" href="/publications/">Publication archive</a></aside><div><NewsTimeline/><div class="news-footer"><a class="text-link" href="/post/">Earlier posts</a><a href="/#projects">Explore research →</a></div></div></div></section>
+</BaseLayout>
+<style>.news-header{padding:36px 0 60px;background:linear-gradient(120deg,#edf4f0,#fafbf8);border-bottom:1px solid var(--line)}.news-header h1{font-size:clamp(3.6rem,7vw,6rem);margin-bottom:22px}.news-header h1 span{color:var(--blue)}.news-header .breadcrumbs{margin-bottom:40px}.news-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:65px}.news-layout aside>p:not(.eyebrow){font-size:.9rem;color:var(--ink-soft);line-height:1.8}.news-layout aside .text-link{font-size:.8rem;margin-top:15px}.news-footer{display:flex;justify-content:space-between;gap:20px;margin-top:32px;font-size:.85rem}@media(max-width:760px){.news-layout{grid-template-columns:1fr;gap:35px}.news-header{padding-bottom:35px}.news-layout aside{border-bottom:1px solid var(--line);padding-bottom:25px}}</style>

@@ -1,0 +1,861 @@
+[
+  {
+    "title": "Large-scale esophageal cancer screening through noncontrast computed tomography and artificial intelligence",
+    "href": "https://www.nature.com/articles/s41591-026-04656-4",
+    "summary": "EAGLE detects esophageal cancer and precancerous lesions on noncontrast chest CT, with validation across 12 centers in three countries involving 80,612 patients in opportunistic and population-based screening settings.",
+    "year": "2026",
+    "authors": "Jian Zhou*, Guangyu Guo*, Jiawen Yao (Project Lead)*. (* equal contribution)",
+    "venue": "Nature Medicine, 1–12",
+    "links": [
+      {
+        "label": "Article",
+        "href": "https://www.nature.com/articles/s41591-026-04656-4"
+      },
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1038/s41591-026-04656-4"
+      },
+      {
+        "label": "Scholar",
+        "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:rO6llkc54NcC"
+      }
+    ],
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:rO6llkc54NcC"
+  },
+  {
+    "title": "Colorectal cancer detection using noncontrast CT and deep learning: a multicenter and international cohort study",
+    "href": "https://doi.org/10.1016/j.annonc.2026.04.009",
+    "summary": "COCA applies deep learning to routine noncontrast CT for colorectal cancer detection, evaluated in multicenter, international, and real-world cohorts.",
+    "year": "2026",
+    "authors": "X Chen et al.",
+    "venue": "Annals of Oncology 37(8), 1144–1156",
+    "links": [
+      {
+        "label": "Article",
+        "href": "https://doi.org/10.1016/j.annonc.2026.04.009"
+      },
+      {
+        "label": "PubMed",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/42025761/"
+      }
+    ],
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:ZHo1McVdvXMC",
+    "kind": "Publication"
+  },
+  {
+    "title": "Multi-modal AI for opportunistic screening, staging and progression risk stratification of steatotic liver disease",
+    "authors": "Y Gao, C Li, W Chang, B Du, X Ye, YH Yeo, Y Xia, H Guo, X Zhang, W Liu, ...",
+    "venue": "Nature Communications 17 (1), 1562",
+    "year": "2026",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:70eg2SAEIzsC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Preoperative Prediction of Esophageal Cancer Survival in CT via Tumor and Lymph Node Context and Geometry Modeling",
+    "authors": "X Gong, J Li, Y Wang, H Li, J Yao, L Zhong, D Guo, K Yan, D Doermann, ...",
+    "venue": "IEEE Transactions on Medical Imaging",
+    "year": "2026",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:HoB7MX3m0LUC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Semantic-Aware Organ-Level Esophageal Tumor Synthesis via Latent Rectified Flow",
+    "year": "2026",
+    "authors": "Qinji Yu, Guangyu Guo, Jiawen Yao, Zhilin Zheng, Tiancheng Lin, Yingda Xia, Yi Guo, Qifeng Wang, Jian Zhou, Ling Zhang",
+    "venue": "MICCAI 2026",
+    "href": "https://papers.miccai.org/miccai-2026/0945-Paper2223.html",
+    "summary": "Semantic-aware organ-level esophageal tumor synthesis with latent rectified flow.",
+    "links": [
+      {
+        "label": "Article",
+        "href": "https://papers.miccai.org/miccai-2026/0945-Paper2223.html"
+      },
+      {
+        "label": "PDF",
+        "href": "https://papers.miccai.org/miccai-2026/paper/2223_paper.pdf"
+      },
+      {
+        "label": "Scholar",
+        "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:3s1wT3WcHBgC"
+      }
+    ],
+    "thumbnail": "/images/publications/soft-cover.svg",
+    "thumbnailAlt": "Thematic cover for Semantic-Aware Organ-Level Esophageal Tumor Synthesis via Latent Rectified Flow",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:3s1wT3WcHBgC"
+  },
+  {
+    "title": "TumorChain: Interleaved Multimodal Chain-of-Thought Reasoning for Traceable Clinical Tumor Analysis",
+    "year": "2026",
+    "authors": "Sijing Li, Zhongwei Qiu, Jiang Liu, Wenqiao Zhang, Tianwei Lin, Yihan Xie, Jianxiang An, Boxiang Yun, Chenglin Yang, Jun Xiao, Guangyu Guo, Jiawen Yao, et al.",
+    "venue": "ICLR 2026",
+    "href": "https://arxiv.org/abs/2603.05867",
+    "summary": "Interleaved multimodal reasoning connects visual evidence with traceable tumor analysis in 3D CT.",
+    "links": [
+      {
+        "label": "Article",
+        "href": "https://arxiv.org/abs/2603.05867"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/ZJU4HealthCare/TumorChain"
+      }
+    ],
+    "thumbnail": "/images/publications/tumorchain-cover.svg",
+    "thumbnailAlt": "Thematic cover for TumorChain: Interleaved Multimodal Chain-of-Thought Reasoning for Traceable Clinical Tumor Analysis"
+  },
+  {
+    "title": "Image classification method, and method and apparatus for training image classification model",
+    "authors": "Y Xia, M Yuan, L Zhang, J Yao, M Qiu, H DONG, J Zhou, L Lu",
+    "venue": "US Patent App. 19/368,870",
+    "year": "2026",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:zA6iFVUQeVQC",
+    "summary": "",
+    "links": [],
+    "kind": "Patent"
+  },
+  {
+    "title": "Image detection method and apparatus, device, and storage medium comprising a first image detection model and a second image detection model to determine a first target lesion type and lesion region and a subcategory of the first target lesion type",
+    "authors": "Y Xia, L Zhang, J Yao, L Lu, X Hua",
+    "venue": "US Patent 12,784,190",
+    "year": "2026",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:BqipwSGYUEgC",
+    "summary": "",
+    "links": [
+      {
+        "label": "Google Patents",
+        "href": "https://patents.google.com/patent/US12784190B2/en"
+      }
+    ],
+    "kind": "Patent"
+  },
+  {
+    "title": "AI-based large-scale screening of gastric cancer from noncontrast CT imaging",
+    "authors": "C Hu, Y Xia, Z Zheng, M Cao, G Zheng, S Chen, J Sun, W Chen, Q Zheng, ...",
+    "venue": "Nature medicine 31 (9), 3011-3019",
+    "year": "2025",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:ldfaerwXgEUC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Deep Attention Learning for Pre-operative Lymph Node Metastasis Prediction in Pancreatic Cancer via Multi-object Relationship Modeling",
+    "authors": "Zhilin Zheng, Xu Fang, Jiawen Yao, Mengmeng Zhu, Le Lu, Yu Shi, Hong Lu, Jianping Lu, Ling Zhang, Chengwei Shao, Yun Bian",
+    "venue": "International Journal of Computer Vision 133, 2996–3019 · Online 2024",
+    "year": "2025",
+    "href": "https://doi.org/10.1007/s11263-024-02314-1",
+    "summary": "Deep attention models relationships among multiple anatomical objects for preoperative lymph node metastasis prediction in pancreatic cancer.",
+    "links": [
+      {
+        "label": "Article",
+        "href": "https://doi.org/10.1007/s11263-024-02314-1"
+      }
+    ],
+    "kind": "Publication",
+    "thumbnail": "/images/publications/deep-attention-cover.svg",
+    "thumbnailAlt": "Thematic cover for Deep Attention Learning for Pre-operative Lymph Node Metastasis Prediction in Pancreatic Cancer via Multi-object Relationship Modeling",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:vV6vV6tmYwMC"
+  },
+  {
+    "title": "Gastric Neoplasm Detection at Contrast-enhanced CT with Deep Learning",
+    "authors": "X Chen, Y Xia, L Yao, S Li, Y Liang, Z Zheng, M Yuan, J Yao, R Zhang, ...",
+    "venue": "Radiology: Artificial Intelligence 8 (1), e250145",
+    "year": "2025",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:g5m5HwL7SMYC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Deep Attention Learning for Pre-operative Lymph Node Metastasis Prediction in Pancreatic Cancer via Multi-object Relationship Modeling (Dec, 10.1007/s11263-024-02314-1, 2024)",
+    "authors": "Z Zheng, X Fang, J Yao, M Zhu, L Lu, Y Shi, H Lu, J Lu, L Zhang, C Shao, ...",
+    "venue": "INTERNATIONAL JOURNAL OF COMPUTER VISION 133 (6), 3804-3804",
+    "year": "2025",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:pqnbT2bcN3wC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Cycleinr: Cycle implicit neural representation for arbitrary-scale volumetric super-resolution of medical data",
+    "authors": "W Fang, Y Tang, H Guo, M Yuan, TCW Mok, K Yan, J Yao, X Chen, Z Liu, ...",
+    "venue": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR …",
+    "year": "2024",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:NaGl4SEjCO4C",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "A colorectal coordinate-driven method for colorectum and colorectal cancer segmentation in conventional ct scans",
+    "authors": "L Yao, Y Xia, Z Chen, S Li, J Yao, D Jin, Y Liang, J Lin, B Zhao, C Han, ...",
+    "venue": "IEEE transactions on neural networks and learning systems 36 (4), 7395-7406",
+    "year": "2024",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:J_g5lzvAfSwC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Boosting medical image-based cancer detection via text-guided supervision from reports",
+    "authors": "G Guo, J Yao, Y Xia, TCW Mok, Z Zheng, J Han, L Lu, D Zhang, J Zhou, ...",
+    "venue": "arXiv preprint arXiv:2405.14230",
+    "year": "2024",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:RYcK_YlVTxYC",
+    "summary": "",
+    "links": [],
+    "kind": "Preprint"
+  },
+  {
+    "title": "Method for training image processing model",
+    "authors": "Y Xia, J Yao, D Jin, X Hua, L Lu, L Zhang",
+    "venue": "US Patent App. 18/046,397",
+    "year": "2024",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:O3NaXMp0MMsC",
+    "summary": "",
+    "links": [],
+    "kind": "Patent"
+  },
+  {
+    "title": "Image processing method, apparatus and non-transitory computer readable medium for performing image processing",
+    "authors": "J Yao, Y Xia, D Jin, X Hua, L Lu, L Zhang",
+    "venue": "US Patent App. 18/046,385",
+    "year": "2024",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:GnPB-g6toBAC",
+    "summary": "",
+    "links": [],
+    "kind": "Patent"
+  },
+  {
+    "title": "Large-scale pancreatic cancer detection via non-contrast CT and deep learning",
+    "href": "https://www.nature.com/articles/s41591-023-02640-w",
+    "summary": "Pancreatic ductal adenocarcinoma (PDAC), the most deadly solid malignancy, is typically detected late and at an inoperable stage. Early …",
+    "links": [
+      {
+        "label": "PDF",
+        "href": "https://www.nature.com/articles/s41591-023-02640-w"
+      },
+      {
+        "label": "Code",
+        "href": "https://www.nature.com/articles/s41591-023-02630-y"
+      },
+      {
+        "label": "News",
+        "href": "https://www.news-medical.net/news/20231123/Breakthrough-AI-tool-PANDA-shows-promise-in-early-detection-of-pancreatic-cancer-using-non-contrast-CT.aspx"
+      },
+      {
+        "label": "中文",
+        "href": "https://www.thepaper.cn/newsDetail_forward_25371385?commTag=true"
+      },
+      {
+        "label": "BibTeX",
+        "href": "/publication/yao-nm-2023/cite.bib"
+      }
+    ],
+    "year": "2023",
+    "authors": "Cao, Kai*, Xia, Yingda*, Yao, Jiawen*, others (* equal contribution)",
+    "venue": "Nature Medicine",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:YFjsv_pBGBYC",
+    "kind": "Publication"
+  },
+  {
+    "title": "Artificial intelligence to predict lymph node metastasis at CT in pancreatic ductal adenocarcinoma",
+    "authors": "Y Bian, Z Zheng, X Fang, H Jiang, M Zhu, J Yu, H Zhao, L Zhang, J Yao, ...",
+    "venue": "Radiology 306 (1), 160-169",
+    "year": "2023",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:e5wmG9Sq2KIC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Devil is in the queries: advancing mask transformers for real-world medical image segmentation and out-of-distribution localization",
+    "authors": "M Yuan, Y Xia, H Dong, Z Chen, J Yao, M Qiu, K Yan, X Yin, Y Shi, ...",
+    "venue": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR …",
+    "year": "2023",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:TFP_iSt0sucC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Cancerunit: Towards a single unified model for effective detection, segmentation, and diagnosis of eight major cancers using a large collection of ct scans",
+    "authors": "J Chen, Y Xia, J Yao, K Yan, J Zhang, L Lu, F Wang, B Zhou, M Qiu, Q Yu, ...",
+    "venue": "2023 IEEE/CVF International Conference on Computer Vision (ICCV), 21270-21281",
+    "year": "2023",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:hMod-77fHWUC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Deformable medical image registration under distribution shifts with neural instance optimization",
+    "authors": "TCW Mok, Z Li, Y Xia, J Yao, L Zhang, J Zhou, L Lu",
+    "venue": "International Workshop on Machine Learning in Medical Imaging, 126-136",
+    "year": "2023",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:NMxIlDl6LWMC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Liver tumor screening and diagnosis in CT with pixel-lesion-patient network",
+    "authors": "K Yan, X Yin, Y Xia, F Wang, S Wang, Y Gao, J Yao, C Li, X Bai, J Zhou, ...",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted …",
+    "year": "2023",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:M3NEmzRMIkIC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Towards a single unified model for effective detection, segmentation, and diagnosis of eight major cancers using a large collection of ct scans",
+    "authors": "J Chen, Y Xia, J Yao, K Yan, J Zhang, L Lu, F Wang, B Zhou, M Qiu, Q Yu",
+    "venue": "arXiv preprint arXiv:2301.12291 1 (2), 8",
+    "year": "2023",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:iH-uZ7U-co4C",
+    "summary": "",
+    "links": [],
+    "kind": "Preprint"
+  },
+  {
+    "title": "M²Fusion: Bayesian-Based Multimodal Multi-level Fusion on Colorectal Cancer Microsatellite Instability Prediction",
+    "authors": "Q Liu, J Yao, L Yao, X Chen, J Zhou, L Lu, L Zhang, Z Liu, Y Huo",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted …",
+    "year": "2023",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:blknAaTinKkC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Cluster-induced mask transformers for effective opportunistic gastric cancer screening on non-contrast CT scans",
+    "authors": "M Yuan, Y Xia, X Chen, J Yao, J Wang, M Qiu, H Dong, J Zhou, B Dong, ...",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted …",
+    "year": "2023",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:maZDTaKrznsC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Improved prognostic prediction of pancreatic Cancer using multi-phase CT by integrating neural distance and texture-aware transformer",
+    "authors": "H Dong, J Yao, Y Tang, M Yuan, Y Xia, J Zhou, H Lu, J Zhou, B Dong, ...",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted …",
+    "year": "2023",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:JV2RwH3_ST0C",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Meta-information-aware dual-path transformer for differential diagnosis of multi-type pancreatic lesions in multi-phase CT",
+    "authors": "B Zhou, Y Xia, J Yao, L Lu, J Zhou, C Liu, JS Duncan, L Zhang",
+    "venue": "International Conference on Information Processing in Medical Imaging, 119-131",
+    "year": "2023",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:bEWYMUwI8FkC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "A deep local attention network for pre-operative lymph node metastasis prediction in pancreatic cancer via multiphase CT imaging",
+    "authors": "Z Zheng, X Fang, J Yao, M Zhu, L Lu, L Huang, J Xiao, Y Shi, H Lu, J Lu, ...",
+    "venue": "arXiv preprint arXiv:2301.01448",
+    "year": "2023",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:r0BpntZqJG4C",
+    "summary": "",
+    "links": [],
+    "kind": "Preprint"
+  },
+  {
+    "title": "Effective Opportunistic Esophageal Cancer Screening using Noncontrast CT Imaging",
+    "href": "https://doi.org/10.1007/978-3-031-16437-8_33",
+    "summary": "Esophageal cancer screening using Non-contrast CT",
+    "links": [],
+    "year": "2022",
+    "authors": "Jiawen Yao, Xianghua Ye, Yingda Xia, Jian Zhou, Yu Shi, Ke Yan, Fang, Lili Lin, Haogang Yu, Xian-Sheng Hua, Le Lu, Dakai Jin, Ling Zhang",
+    "venue": "MICCAI 2022",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:_Qo2XoVZTnwC",
+    "kind": "Publication"
+  },
+  {
+    "title": "Deep Learning for Fully Automated Prediction of Overall Survival in Patients Undergoing Resection for Pancreatic Cancer: A Retrospective Multicenter Study",
+    "href": "https://doi.org/10.1097/SLA.0000000000005465",
+    "summary": "Another pancreatic cancer work milestone for our group.",
+    "links": [
+      {
+        "label": "BibTeX",
+        "href": "/publication/yao-as-2022/cite.bib"
+      }
+    ],
+    "year": "2022",
+    "authors": "Jiawen Yao*, Kai Cao*, Yang Hou*, Jian Zhou*, Yingda Xia, Isabella Nogues, Qike Song, Hui, Xianghua Ye, Jianping Lu, Gang, Hong Lu, Chuanmiao Xie, Rong Zhang, Jin, Zaiyi Liu, Feng Gao, Yafei Qi, Xu, Yang Zheng, Le Lu, Yu Shi#, Ling Zhang",
+    "venue": "Annals of Surgery",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:TQgYirikUcIC",
+    "kind": "Publication"
+  },
+  {
+    "title": "Hierarchical transformer for survival prediction using multimodality whole slide images and genomics",
+    "authors": "C Li, X Zhu, J Yao, J Huang",
+    "venue": "2022 26th international conference on pattern recognition (ICPR), 4256-4262",
+    "year": "2022",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:j3f4tGmQtD8C",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "DeepCRC: colorectum and colorectal cancer segmentation in CT scans via deep colorectal coordinate transform",
+    "authors": "L Yao, Y Xia, H Zhang, J Yao, D Jin, B Qiu, Y Zhang, S Li, Y Liang, ...",
+    "venue": "International conference on medical image computing and computer-assisted …",
+    "year": "2022",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:RHpTSmoSYBkC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Preoperative survival prediction method based on enhanced medical images and computing device using thereof",
+    "authors": "J Yao, L Zhang, L Lu",
+    "venue": "US Patent App. 17/165,369",
+    "year": "2022",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:R3hNpaxXUhUC",
+    "summary": "",
+    "links": [],
+    "kind": "Patent"
+  },
+  {
+    "title": "Training a deep multiview model using small samples of medical data",
+    "authors": "J Huang, X Zhu, J Yao",
+    "venue": "Artificial Intelligence in Cancer Diagnosis and Prognosis, Volume 1: Lung …",
+    "year": "2022",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:4JMBOYKVnBMC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Method, device, and storage medium for pancreatic mass segmentation, diagnosis, and quantitative patient management",
+    "authors": "T Zhao, K Cao, L Zhang, J Yao, L Lu",
+    "venue": "US Patent App. 17/213,343",
+    "year": "2022",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:HDshCWvjkbEC",
+    "summary": "",
+    "links": [],
+    "kind": "Patent"
+  },
+  {
+    "title": "DeepPrognosis: Preoperative Prediction of Pancreatic Cancer Survival and Surgical Margin via Comprehensive Understanding of Dynamic Contrast-Enhanced CT Imaging and Tumor-Vascular Contact Parsing",
+    "href": "https://doi.org/10.1016/j.media.2021.102150",
+    "summary": "MICCAI-MedIA (Medical Image Analysis) Special Issue of Best Papers in 2020",
+    "links": [
+      {
+        "label": "PDF",
+        "href": "https://www.sciencedirect.com/science/article/abs/pii/S1361841521001961?via%3Dihub"
+      },
+      {
+        "label": "BibTeX",
+        "href": "/publication/yao-mediadeepprog-2021/cite.bib"
+      }
+    ],
+    "year": "2021",
+    "authors": "Jiawen Yao*, Yu Shi*, Kai Cao*, Le Lu, Jianping Lu, Qike Song, Gang, Jin, Yang Hou, Ling Zhang",
+    "venue": "Medical Image Analysis (MICCAI 2020 Selected Best Papers SI)",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:hC7cP41nSMkC",
+    "kind": "Publication"
+  },
+  {
+    "title": "Deep learning for fully-automated prediction of overall survival in patients with oropharyngeal cancer using FDG PET imaging",
+    "href": "https://pubmed.ncbi.nlm.nih.gov/33947697/",
+    "summary": "My co-first authorship clinical paper on oncology.",
+    "links": [
+      {
+        "label": "Code",
+        "href": "https://github.com/deep-med/DeepPET-OPSCC-Example"
+      }
+    ],
+    "year": "2021",
+    "authors": "Nai-Ming Cheng*, Jiawen Yao*, Jin, Xianghua Ye, Shilin Zhao, Kui Zhao, Wenlan Zhou, Isabella Nogues, Yuankai Huo, Chun-Ta Liao, Hung-Ming Wang, Chien-Yu Lin, Li-Yu Lee, Jin, Le Lu, Ling Zhang* and Tzu-Chen Yen*",
+    "venue": "Clinical Cancer Research",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:L8Ckcad2t8MC",
+    "kind": "Publication"
+  },
+  {
+    "title": "3D graph anatomy geometry-integrated network for pancreatic mass segmentation, diagnosis, and quantitative patient management",
+    "authors": "T Zhao, K Cao, J Yao, I Nogues, L Lu, L Huang, J Xiao, Z Yin, L Zhang",
+    "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …",
+    "year": "2021",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:mVmsd5A6BfQC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Effective pancreatic cancer screening on non-contrast CT scans via anatomy-aware transformers",
+    "authors": "Y Xia, J Yao, L Lu, L Huang, G Xie, J Xiao, A Yuille, K Cao, L Zhang",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted …",
+    "year": "2021",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:hFOr9nPyWt4C",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Medical image classification method and related device",
+    "authors": "B Zhou, AP Harrison, J Yao, L Lu",
+    "venue": "US Patent App. 16/546,627",
+    "year": "2021",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:dhFuZR0502QC",
+    "summary": "",
+    "links": [],
+    "kind": "Patent"
+  },
+  {
+    "title": "Enhanced medical images processing method and computing device",
+    "authors": "J Yao, D Jin, L Lu",
+    "venue": "US Patent 10,984,530",
+    "year": "2021",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:ZeXyd9-uunAC",
+    "summary": "",
+    "links": [],
+    "kind": "Patent"
+  },
+  {
+    "title": "Whole Slide Images based Cancer Survival Prediction using Attention Guided Deep Multiple Instance Learning Networks",
+    "href": "https://doi.org/10.1016/j.media.2020.101789",
+    "summary": "This is an improved version of our MICCAI 19 work. Most cited articles of MedIA since 2020.",
+    "links": [
+      {
+        "label": "PDF",
+        "href": "https://linkinghub.elsevier.com/retrieve/pii/S1361841520301535"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/uta-smile/DeepAttnMISL"
+      },
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1016/j.media.2020.101789"
+      },
+      {
+        "label": "BibTeX",
+        "href": "/publication/yao-whole-2020/cite.bib"
+      }
+    ],
+    "year": "2020",
+    "authors": "Jiawen Yao, Xinliang Zhu, Jitendra Jonnagaddala, Nicholas Hawkins, Junzhou Huang",
+    "venue": "Medical Image Analysis, MICCAI 2019",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:4TOpqqG69KYC",
+    "kind": "Publication"
+  },
+  {
+    "title": "Graph attention multi-instance learning for accurate colorectal cancer staging",
+    "authors": "A Raju, J Yao, MMH Haq, J Jonnagaddala, J Huang",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted …",
+    "year": "2020",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:4DMP91E08xMC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Robust pancreatic ductal adenocarcinoma segmentation with multi-institutional multi-phase partially-annotated CT scans",
+    "authors": "L Zhang, Y Shi, J Yao, Y Bian, K Cao, D Jin, J Xiao, L Lu",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted …",
+    "year": "2020",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:aqlVkmm33-oC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Deepprognosis: Preoperative prediction of pancreatic cancer survival and surgical margin via contrast-enhanced CT imaging",
+    "authors": "J Yao, Y Shi, L Lu, J Xiao, L Zhang",
+    "venue": "International conference on medical image computing and computer-assisted …",
+    "year": "2020",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:qxL8FJ1GzNcC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Radiologic risk factors for mortality of patients with COVID-19 Pneumonia in Wuhan, China: a retrospective study",
+    "authors": "X Li, Z Chen, L Ye, L Zhang, N Li, D Jin, L Gao, X Liu, B Lai, J Yao, D Guo, ...",
+    "venue": "",
+    "year": "2020",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:-f6ydRqryjwC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Deep multi-instance learning for survival prediction from whole slide images",
+    "authors": "J Yao, X Zhu, J Huang",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted …",
+    "year": "2019",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:kNdYIx-mwKoC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Integrating 3D Geometry of Organ for Improving Medical Image Segmentation",
+    "authors": "J Yao, J Cai, D Yang, D Xu, J Huang",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted …",
+    "year": "2019",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:KlAtU1dfN6UC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "CT data curation for liver patients: phase recognition in dynamic contrast-enhanced CT",
+    "authors": "B Zhou, AP Harrison, J Yao, CT Cheng, J Xiao, CH Liao, L Lu",
+    "venue": "MICCAI Workshop on Domain Adaptation and Representation Transfer, 139-147",
+    "year": "2019",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:_kc_bZDykSQC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "An efficient algorithm for dynamic MRI using low-rank and total variation regularizations",
+    "href": "/publication/yao-efficient-2018/",
+    "summary": "The extension version of MICCAI 2015. MATLAB Code is available.",
+    "links": [
+      {
+        "label": "PDF",
+        "href": "http://ranger.uta.edu/~huang/papers/MedIA18_MRI.pdf"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/uta-smile/FTVNNR_Dynamic_MRI_MEDIA"
+      },
+      {
+        "label": "BibTeX",
+        "href": "/publication/yao-efficient-2018/cite.bib"
+      }
+    ],
+    "year": "2018",
+    "authors": "Jiawen Yao, Zheng Xu, Xiaolei Huang, Junzhou Huang",
+    "venue": "Medical image analysis, MICCAI 2015",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:UebtZRa9Y70C",
+    "kind": "Publication"
+  },
+  {
+    "title": "Graph CNN for survival analysis on whole slide pathological images",
+    "authors": "R Li, J Yao, X Zhu, Y Li, J Huang",
+    "venue": "International conference on medical image computing and computer-assisted …",
+    "year": "2018",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:8k81kl-MbHgC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Weakly supervised deep learning for thoracic disease classification and localization on chest x-rays",
+    "authors": "C Yan, J Yao, R Li, Z Xu, J Huang",
+    "venue": "Proceedings of the 2018 ACM international conference on bioinformatics …",
+    "year": "2018",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:0EnyYjriUFMC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "A simple primal-dual algorithm for nuclear norm and total variation regularization",
+    "authors": "Z Zhu, J Yao, Z Xu, J Huang, B Zhang",
+    "venue": "Neurocomputing 289, 1-12",
+    "year": "2018",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:hqOjcs7Dif8C",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Cohesion-driven Online Actor-Critic Reinforcement Learning for mHealth Intervention",
+    "authors": "F Zhu, P Liao, X Zhu, J Yao, J Huang",
+    "venue": "Proceedings of the 2018 ACM International Conference on Bioinformatics …",
+    "year": "2018",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:5nxA0vEk-isC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Robust Contextual Bandit via the Capped-Norm for Mobile Health Intervention",
+    "authors": "F Zhu, X Zhu, S Wang, J Yao, Z Xiao, J Huang",
+    "venue": "International Workshop on Machine Learning in Medical Imaging, 10-18",
+    "year": "2018",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:MXK_kJrjxJIC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Deep correlational learning for survival prediction from multi-modality data",
+    "href": "/publication/yao-deep-2017/",
+    "summary": "",
+    "links": [
+      {
+        "label": "BibTeX",
+        "href": "/publication/yao-deep-2017/cite.bib"
+      }
+    ],
+    "year": "2017",
+    "authors": "Jiawen Yao, Xinliang Zhu, Feiyun Zhu, Junzhou Huang",
+    "venue": "MICCAI 2017 Oral Presentation",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:Se3iqnhoufwC",
+    "kind": "Publication"
+  },
+  {
+    "title": "Wsisa: Making survival prediction from whole slide histopathological images",
+    "href": "/publication/zhu-wsisa-2017/",
+    "summary": "Use Deep learning model to predict survival from WSI.",
+    "links": [
+      {
+        "label": "PDF",
+        "href": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Zhu_WSISA_Making_Survival_CVPR_2017_paper.pdf"
+      },
+      {
+        "label": "BibTeX",
+        "href": "/publication/zhu-wsisa-2017/cite.bib"
+      }
+    ],
+    "year": "2017",
+    "authors": "Xinliang Zhu, Jiawen Yao, Feiyun Zhu, Junzhou Huang",
+    "venue": "CVPR 2017",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:LkGwnXOMwfcC",
+    "kind": "Publication"
+  },
+  {
+    "title": "Background subtraction using spatio-temporal group sparsity recovery",
+    "authors": "X Liu, J Yao, X Hong, X Huang, Z Zhou, C Qi, G Zhao",
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology 28 (8), 1737-1751",
+    "year": "2017",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:_FxGoFyzp5QC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Imaging biomarker discovery for lung cancer survival prediction",
+    "href": "/publication/yao-imaging-2016/",
+    "summary": "",
+    "links": [
+      {
+        "label": "BibTeX",
+        "href": "/publication/yao-imaging-2016/cite.bib"
+      }
+    ],
+    "year": "2016",
+    "authors": "Jiawen Yao, Sheng Wang, Xinliang Zhu, Junzhou Huang",
+    "venue": "MICCAI 2016 Oral Presentation",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:eQOLeE2rZwMC",
+    "kind": "Publication"
+  },
+  {
+    "title": "Deep convolutional neural network for survival analysis with pathological images",
+    "authors": "X Zhu, J Yao, J Huang",
+    "venue": "IEEE BIBM 2016 · IEEE BIBM Test of Time Award",
+    "year": "2016",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:ufrVoPGSRksC",
+    "summary": "DeepConvSurv learns survival risk from pathological images. Recipient of the IEEE BIBM Test of Time Award for its lasting research impact.",
+    "links": [
+      {
+        "label": "About the award",
+        "href": "https://www3.cs.stonybrook.edu/~bibm2026/awards.html"
+      }
+    ],
+    "kind": "Publication"
+  },
+  {
+    "title": "Subtype cell detection with an accelerated deep convolution neural network",
+    "authors": "S Wang, J Yao, Z Xu, J Huang",
+    "venue": "International Conference on Medical Image Computing and Computer-Assisted …",
+    "year": "2016",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:YsMSGLbcyi4C",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Lung cancer survival prediction from pathological images and genetic data—an integration study",
+    "authors": "X Zhu, J Yao, X Luo, G Xiao, Y Xie, A Gazdar, J Huang",
+    "venue": "2016 IEEE 13th International Symposium on Biomedical Imaging (ISBI), 1173-1176",
+    "year": "2016",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:Y0pCki6q_DkC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Imaging-genetic data mapping for clinical outcome prediction via supervised conditional gaussian graphical model",
+    "authors": "X Zhu, J Yao, G Xiao, Y Xie, J Rodriguez-Canales, ER Parra, C Behrens, ...",
+    "venue": "2016 IEEE international conference on bioinformatics and biomedicine (BIBM …",
+    "year": "2016",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:WF5omc3nYNoC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Background subtraction based on low-rank and structured sparse decomposition",
+    "href": "/publication/liu-background-2015/",
+    "summary": "Extension of ICME 2014, MATLAB code is available.",
+    "links": [
+      {
+        "label": "PDF",
+        "href": "http://www.ee.oulu.fi/~xliu/paper/2015/2015TIP.pdf"
+      },
+      {
+        "label": "Code",
+        "href": "http://www.ee.oulu.fi/~xliu/research/lsd/LSD.html"
+      },
+      {
+        "label": "BibTeX",
+        "href": "/publication/liu-background-2015/cite.bib"
+      }
+    ],
+    "year": "2015",
+    "authors": "Xin Liu, Guoying Zhao, Jiawen Yao, Chun Qi",
+    "venue": "IEEE Transactions on Image Processing",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:9yKSN-GCB0IC",
+    "kind": "Publication"
+  },
+  {
+    "title": "Accelerated Dynamic MRI Reconstruction with Total Variation and Nuclear Norm Regularization",
+    "authors": "J Yao, Z Xu, X Huang, J Huang",
+    "venue": "Medical Image Computing and Computer-Assisted Intervention–MICCAI 2015, 635-642",
+    "year": "2015",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:zYLM7Y9cAGgC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Computer-Assisted Diagnosis of Lung Cancer Using Quantitative Topology Features",
+    "authors": "J Yao, D Ganti, X Luo, G Xiao, Y Xie, S Yan, J Huang",
+    "venue": "Springer International Publishing",
+    "year": "2015",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:IjCSPb-OGe4C",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  },
+  {
+    "title": "Foreground detection using low rank and structured sparsity",
+    "authors": "J Yao, X Liu, C Qi",
+    "venue": "2014 IEEE international conference on multimedia and expo (ICME), 1-6",
+    "year": "2014",
+    "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:u-x6o8ySG0sC",
+    "summary": "",
+    "links": [],
+    "kind": "Publication"
+  }
+]

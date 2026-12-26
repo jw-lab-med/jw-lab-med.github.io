@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import publications from '../data/publications.json';
+---
+<BaseLayout title="Publications · Jiawen Yao">
+  <header class="page-hero people-hero"><div class="container"><div class="breadcrumbs"><a href="/">Home</a> / Publications</div><p class="eyebrow">Research</p><h1>Publications.</h1><p class="lede">Research in medical imaging, machine learning, and precision medicine.</p><a class="text-link" href="https://scholar.google.com/citations?user=krtXz3QAAAAJ&hl=en">Google Scholar</a></div></header>
+  <section class="section section--tight"><div class="container">
+    <div class="filters"><label>Search<input id="archive-search" class="field" type="search" placeholder="Title, author, or journal" /></label><label>Year<select id="archive-year" class="field"><option value="">All years</option>{[...new Set(publications.map(p=>p.year).filter(Boolean))].map(year=><option value={year}>{year}</option>)}</select></label><label>Type<select id="archive-kind" class="field"><option value="">All types</option><option>Publication</option><option>Preprint</option><option>Patent</option></select></label></div>
+    <p id="archive-count" role="status">{publications.length} records</p>
+    <div class="publication-list">{publications.map(pub=><article class="publication card pub-entry" data-search={`${pub.title} ${pub.authors} ${pub.venue}`.toLowerCase()} data-year={pub.year} data-kind={pub.kind || 'Publication'}><div class="publication-year">{pub.year || '—'}</div><div><span class="venue">{pub.venue}</span><h3><a href={pub.href}>{pub.title}</a></h3><p>{pub.authors}</p>{pub.summary && <p>{pub.summary}</p>}<div class="publication-links">{pub.links.map(link=><a class="tag" href={link.href}>{link.label} ↗</a>)}{pub.href.includes('scholar.google.com') && <a class="tag" href={pub.href}>Scholar ↗</a>}</div></div></article>)}</div>
+    <p id="archive-empty" class="empty-state" hidden>No matching publications.</p>
+    <p style="margin-top:2rem;color:var(--ink-soft);font-size:.85rem">Scholar records are combined with existing website publications. Author and venue abbreviations follow the source. <a href="/publication/">Original publication archive ↗</a></p>
+  </div></section>
+  <script>
+    const search=document.querySelector<HTMLInputElement>('#archive-search')!;
+    const year=document.querySelector<HTMLSelectElement>('#archive-year')!;
+    const kind=document.querySelector<HTMLSelectElement>('#archive-kind')!;
+    const entries=Array.from(document.querySelectorAll<HTMLElement>('.pub-entry'));
+    function filter(){let count=0;entries.forEach(entry=>{entry.hidden=!(entry.dataset.search?.includes(search.value.trim().toLowerCase()) && (!year.value || entry.dataset.year===year.value) && (!kind.value || entry.dataset.kind===kind.value));if(!entry.hidden)count++;});document.querySelector('#archive-count')!.textContent=`${count} records`;document.querySelector<HTMLElement>('#archive-empty')!.hidden=count>0;}
+    search.addEventListener('input',filter);year.addEventListener('change',filter);kind.addEventListener('change',filter);
+  </script>
+</BaseLayout>

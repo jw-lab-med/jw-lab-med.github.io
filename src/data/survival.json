@@ -1,0 +1,259 @@
+{
+  "papers": [
+    {
+      "title": "Preoperative Prediction of Esophageal Cancer Survival in CT via Tumor and Lymph Node Context and Geometry Modeling",
+      "authors": "X Gong, J Li, Y Wang, H Li, J Yao, L Zhong, D Guo, K Yan, D Doermann, ...",
+      "venue": "IEEE Transactions on Medical Imaging 45(6), 3111–3123",
+      "year": "2026",
+      "href": "https://doi.org/10.1109/TMI.2026.3670159",
+      "summary": "",
+      "links": [],
+      "kind": "Publication",
+      "theme": "esophagus"
+    },
+    {
+      "title": "Improved prognostic prediction of pancreatic Cancer using multi-phase CT by integrating neural distance and texture-aware transformer",
+      "authors": "H Dong, J Yao, Y Tang, M Yuan, Y Xia, J Zhou, H Lu, J Zhou, B Dong, ...",
+      "venue": "MICCAI 2023",
+      "year": "2023",
+      "href": "https://arxiv.org/abs/2308.00507",
+      "summary": "",
+      "links": [],
+      "kind": "Publication",
+      "theme": "pancreas"
+    },
+    {
+      "title": "Deep Learning for Fully Automated Prediction of Overall Survival in Patients Undergoing Resection for Pancreatic Cancer: A Retrospective Multicenter Study",
+      "href": "https://doi.org/10.1097/SLA.0000000000005465",
+      "summary": "Another pancreatic cancer work milestone for our group.",
+      "links": [
+        {
+          "label": "BibTeX",
+          "href": "/publication/yao-as-2022/cite.bib"
+        }
+      ],
+      "year": "2023",
+      "authors": "Jiawen Yao*, Kai Cao*, Yang Hou*, Jian Zhou*, Yingda Xia, Isabella Nogues, Qike Song, Hui, Xianghua Ye, Jianping Lu, Gang, Hong Lu, Chuanmiao Xie, Rong Zhang, Jin, Zaiyi Liu, Feng Gao, Yafei Qi, Xu, Yang Zheng, Le Lu, Yu Shi#, Ling Zhang",
+      "venue": "Annals of Surgery 278(1), e68–e79 · Online 2022",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:TQgYirikUcIC",
+      "kind": "Publication",
+      "theme": "pancreas"
+    },
+    {
+      "title": "Hierarchical transformer for survival prediction using multimodality whole slide images and genomics",
+      "authors": "C Li, X Zhu, J Yao, J Huang",
+      "venue": "ICPR 2022, 4256–4262",
+      "year": "2022",
+      "href": "https://arxiv.org/abs/2211.16632",
+      "summary": "",
+      "links": [],
+      "kind": "Publication",
+      "theme": "multimodal"
+    },
+    {
+      "title": "DeepPrognosis: Preoperative Prediction of Pancreatic Cancer Survival and Surgical Margin via Comprehensive Understanding of Dynamic Contrast-Enhanced CT Imaging and Tumor-Vascular Contact Parsing",
+      "href": "https://doi.org/10.1016/j.media.2021.102150",
+      "summary": "MICCAI-MedIA (Medical Image Analysis) Special Issue of Best Papers in 2020",
+      "links": [
+        {
+          "label": "PDF",
+          "href": "https://www.sciencedirect.com/science/article/abs/pii/S1361841521001961?via%3Dihub"
+        },
+        {
+          "label": "BibTeX",
+          "href": "/publication/yao-mediadeepprog-2021/cite.bib"
+        }
+      ],
+      "year": "2021",
+      "authors": "Jiawen Yao*, Yu Shi*, Kai Cao*, Le Lu, Jianping Lu, Qike Song, Gang, Jin, Yang Hou, Ling Zhang",
+      "venue": "Medical Image Analysis (MICCAI 2020 Selected Best Papers SI)",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:hC7cP41nSMkC",
+      "kind": "Publication",
+      "theme": "pancreas"
+    },
+    {
+      "title": "Deep learning for fully-automated prediction of overall survival in patients with oropharyngeal cancer using FDG PET imaging",
+      "href": "https://doi.org/10.1158/1078-0432.CCR-20-4935",
+      "summary": "My co-first authorship clinical paper on oncology.",
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/deep-med/DeepPET-OPSCC-Example"
+        }
+      ],
+      "year": "2021",
+      "authors": "Nai-Ming Cheng*, Jiawen Yao*, Jin, Xianghua Ye, Shilin Zhao, Kui Zhao, Wenlan Zhou, Isabella Nogues, Yuankai Huo, Chun-Ta Liao, Hung-Ming Wang, Chien-Yu Lin, Li-Yu Lee, Jin, Le Lu, Ling Zhang* and Tzu-Chen Yen*",
+      "venue": "Clinical Cancer Research · 2021",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:L8Ckcad2t8MC",
+      "kind": "Publication",
+      "theme": "pet"
+    },
+    {
+      "title": "Whole Slide Images based Cancer Survival Prediction using Attention Guided Deep Multiple Instance Learning Networks",
+      "href": "https://doi.org/10.1016/j.media.2020.101789",
+      "summary": "This is an improved version of our MICCAI 19 work. Most cited articles of MedIA since 2020.",
+      "links": [
+        {
+          "label": "PDF",
+          "href": "https://linkinghub.elsevier.com/retrieve/pii/S1361841520301535"
+        },
+        {
+          "label": "Code",
+          "href": "https://github.com/uta-smile/DeepAttnMISL"
+        },
+        {
+          "label": "DOI",
+          "href": "https://doi.org/10.1016/j.media.2020.101789"
+        },
+        {
+          "label": "BibTeX",
+          "href": "/publication/yao-whole-2020/cite.bib"
+        }
+      ],
+      "year": "2020",
+      "authors": "Jiawen Yao, Xinliang Zhu, Jitendra Jonnagaddala, Nicholas Hawkins, Junzhou Huang",
+      "venue": "Medical Image Analysis 65, 101789",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:4TOpqqG69KYC",
+      "kind": "Publication",
+      "theme": "pathology"
+    },
+    {
+      "title": "Deepprognosis: Preoperative prediction of pancreatic cancer survival and surgical margin via contrast-enhanced CT imaging",
+      "authors": "J Yao, Y Shi, L Lu, J Xiao, L Zhang",
+      "venue": "International conference on medical image computing and computer-assisted …",
+      "year": "2020",
+      "href": "https://arxiv.org/abs/2008.11853",
+      "summary": "",
+      "links": [],
+      "kind": "Publication",
+      "theme": "pancreas"
+    },
+    {
+      "title": "Deep multi-instance learning for survival prediction from whole slide images",
+      "authors": "J Yao, X Zhu, J Huang",
+      "venue": "International Conference on Medical Image Computing and Computer-Assisted …",
+      "year": "2019",
+      "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:kNdYIx-mwKoC",
+      "summary": "",
+      "links": [],
+      "kind": "Publication",
+      "theme": "pathology"
+    },
+    {
+      "title": "Graph CNN for survival analysis on whole slide pathological images",
+      "authors": "R Li, J Yao, X Zhu, Y Li, J Huang",
+      "venue": "International conference on medical image computing and computer-assisted …",
+      "year": "2018",
+      "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:8k81kl-MbHgC",
+      "summary": "",
+      "links": [],
+      "kind": "Publication",
+      "theme": "pathology"
+    },
+    {
+      "title": "Deep correlational learning for survival prediction from multi-modality data",
+      "href": "https://doi.org/10.1007/978-3-319-66185-8_46",
+      "summary": "",
+      "links": [
+        {
+          "label": "BibTeX",
+          "href": "/publication/yao-deep-2017/cite.bib"
+        }
+      ],
+      "year": "2017",
+      "authors": "Jiawen Yao, Xinliang Zhu, Feiyun Zhu, Junzhou Huang",
+      "venue": "MICCAI 2017 Oral Presentation",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:Se3iqnhoufwC",
+      "kind": "Publication",
+      "theme": "multimodal"
+    },
+    {
+      "title": "Wsisa: Making survival prediction from whole slide histopathological images",
+      "href": "/publication/zhu-wsisa-2017/",
+      "summary": "Use Deep learning model to predict survival from WSI.",
+      "links": [
+        {
+          "label": "PDF",
+          "href": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Zhu_WSISA_Making_Survival_CVPR_2017_paper.pdf"
+        },
+        {
+          "label": "BibTeX",
+          "href": "/publication/zhu-wsisa-2017/cite.bib"
+        }
+      ],
+      "year": "2017",
+      "authors": "Xinliang Zhu, Jiawen Yao, Feiyun Zhu, Junzhou Huang",
+      "venue": "CVPR 2017",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:LkGwnXOMwfcC",
+      "kind": "Publication",
+      "theme": "pathology"
+    },
+    {
+      "title": "Imaging biomarker discovery for lung cancer survival prediction",
+      "href": "/publication/yao-imaging-2016/",
+      "summary": "",
+      "links": [
+        {
+          "label": "BibTeX",
+          "href": "/publication/yao-imaging-2016/cite.bib"
+        }
+      ],
+      "year": "2016",
+      "authors": "Jiawen Yao, Sheng Wang, Xinliang Zhu, Junzhou Huang",
+      "venue": "MICCAI 2016 Oral Presentation",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:eQOLeE2rZwMC",
+      "kind": "Publication",
+      "theme": "pathology"
+    },
+    {
+      "title": "Deep convolutional neural network for survival analysis with pathological images",
+      "authors": "X Zhu, J Yao, J Huang",
+      "venue": "IEEE BIBM 2016 · IEEE BIBM Test of Time Award",
+      "year": "2016",
+      "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:ufrVoPGSRksC",
+      "summary": "DeepConvSurv learns survival risk from pathological images. Recipient of the IEEE BIBM Test of Time Award for its lasting research impact.",
+      "links": [
+        {
+          "label": "About the award",
+          "href": "https://www3.cs.stonybrook.edu/~bibm2026/awards.html"
+        }
+      ],
+      "kind": "Publication",
+      "theme": "pathology"
+    },
+    {
+      "title": "Lung cancer survival prediction from pathological images and genetic data—an integration study",
+      "authors": "X Zhu, J Yao, X Luo, G Xiao, Y Xie, A Gazdar, J Huang",
+      "venue": "2016 IEEE 13th International Symposium on Biomedical Imaging (ISBI), 1173-1176",
+      "year": "2016",
+      "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:Y0pCki6q_DkC",
+      "summary": "",
+      "links": [],
+      "kind": "Publication",
+      "theme": "multimodal"
+    },
+    {
+      "title": "Imaging-genetic data mapping for clinical outcome prediction via supervised conditional gaussian graphical model",
+      "authors": "X Zhu, J Yao, G Xiao, Y Xie, J Rodriguez-Canales, ER Parra, C Behrens, ...",
+      "venue": "2016 IEEE international conference on bioinformatics and biomedicine (BIBM …",
+      "year": "2016",
+      "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:WF5omc3nYNoC",
+      "summary": "",
+      "links": [],
+      "kind": "Publication",
+      "theme": "multimodal"
+    }
+  ],
+  "related": [
+    {
+      "title": "Preoperative survival prediction method based on enhanced medical images and computing device using thereof",
+      "authors": "J Yao, L Zhang, L Lu",
+      "venue": "US Patent App. 17/165,369",
+      "year": "2022",
+      "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=krtXz3QAAAAJ&pagesize=100&citation_for_view=krtXz3QAAAAJ:R3hNpaxXUhUC",
+      "summary": "",
+      "links": [],
+      "kind": "Patent"
+    }
+  ]
+}

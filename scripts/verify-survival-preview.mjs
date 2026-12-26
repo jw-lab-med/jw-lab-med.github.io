@@ -1,0 +1,24 @@
+import { chromium } from 'file:///C:/Users/utayao/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+const browser=await chromium.launch({headless:true,channel:'chrome'});
+const page=await browser.newPage({viewport:{width:1440,height:1080}});
+const errors=[];page.on('pageerror',error=>errors.push(error.message));
+await page.goto('http://127.0.0.1:4321/project/survival-project/zh/',{waitUntil:'networkidle'});
+if(await page.locator('.method-figure').count()!==5)throw Error('Missing method figures');
+await page.locator('#pathology .method-figure').scrollIntoViewIfNeeded();
+await page.screenshot({path:'survival-preview.png'});
+await page.selectOption('#survival-filter','pet');
+if(await page.locator('.research-list li:visible').count()!==1)throw Error('PET filter failed');
+await page.selectOption('#survival-filter','all');
+if(await page.locator('.research-list li:visible').count()!==16)throw Error('All filter failed');
+await page.locator('.languages a[lang="en"]').click();
+await page.waitForURL('**/project/survival-project/');
+if(await page.locator('html').getAttribute('lang')!=='en')throw Error('Language switch failed');
+await page.setViewportSize({width:390,height:844});
+await page.goto('http://127.0.0.1:4321/project/survival-project/zh/',{waitUntil:'networkidle'});
+if(await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth))throw Error('Mobile page overflow');
+await page.locator('#pathology .method-figure').scrollIntoViewIfNeeded();
+await page.screenshot({path:'survival-mobile-preview.png'});
+if(errors.length)throw Error(errors.join('\n'));
+console.log('Desktop/mobile layout, language switch, 16-paper filter and browser errors verified.');
+await browser.close();
+

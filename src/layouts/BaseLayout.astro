@@ -1,0 +1,45 @@
+---
+import '../styles/global.css';
+const { lang = 'en', alternates = [] } = Astro.props;
+const zh = lang === 'zh-CN';
+const labels: Record<string, string> = { About: '关于', Research: '研究', People: '团队', Publications: '论文', News: '动态', Service: '学术服务', Contact: '联系' };
+const { title = 'Jiawen Yao · Medical AI & Precision Oncology', description = 'Jiawen Yao — Medical AI research in cancer screening, medical image analysis, and survival prediction. Associate Professor (Tenured), Beijing Jiaotong University.' } = Astro.props;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    {alternates.map((alternate: { lang: string; href: string }) => <link rel="alternate" hreflang={alternate.lang} href={new URL(alternate.href, Astro.site)} />)}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{zh ? '跳转到正文' : 'Skip to content'}</a>
+    <header class="site-header"><div class="container nav">
+      <a class="brand" href="/" aria-label="Jiawen Yao home"><span class="monogram">JY<span>·</span></span><span><span class="brand-name">JIAWEN YAO</span><span class="brand-sub">MEDICAL AI · PRECISION ONCOLOGY</span></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">☰</button>
+      <nav class="nav-links" id="main-nav" aria-label="Primary navigation">{[['About','/#about'],['Research','/#projects'],['People','/people/'],['Publications','/publications/'],['News','/news/'],['Service','/#skills'],['Contact','/#contact']].map(([label,href])=><a href={href} aria-current={Astro.url.pathname.replace(/\/$/, '') === href.replace(/\/$/, '') ? 'page' : undefined}>{zh ? labels[label] : label}</a>)}</nav>
+    </div></header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer"><div class="container"><div class="footer-grid">
+      <div><div class="footer-brand">Jiawen Yao</div><p class="footer-copy">{zh ? '通过计算机视觉、机器学习与医学影像推动精准医疗。' : 'Advancing precision medicine through computer vision, machine learning, and medical imaging.'}</p></div>
+      <div><div class="footer-title">{zh ? '探索' : 'Explore'}</div><div class="footer-links"><a href="/#about">{zh ? '个人简介' : 'Biography'}</a><a href="/#projects">Research</a><a href="/people/">People</a><a href="/publications/">{zh ? '论文列表' : 'Publication archive'}</a></div></div>
+      <div><div class="footer-title">{zh ? '联系' : 'Connect'}</div><div class="footer-links"><a href="https://scholar.google.com/citations?user=krtXz3QAAAAJ&hl=en">Google Scholar ↗</a><a href="https://github.com/utayao">GitHub ↗</a><a href="mailto:yjiaweneecs@gmail.com">{zh ? '邮件 ↗' : 'Email ↗'}</a></div></div>
+    </div><div class="footer-bottom"><span>© {new Date().getFullYear()} Jiawen Yao</span><span>{zh ? '医学影像，洞见未来。' : 'Medical imaging. Meaningful insights.'}</span></div></div></footer>
+    <script>
+      const toggle = document.querySelector<HTMLButtonElement>('.nav-toggle');
+      const nav = document.querySelector<HTMLElement>('#main-nav');
+      function setMenu(open: boolean) { toggle?.setAttribute('aria-expanded', String(open)); toggle?.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); nav?.setAttribute('data-open', String(open)); }
+      toggle?.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+      nav?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+      document.addEventListener('keydown', event => { if(event.key === 'Escape') { setMenu(false); toggle?.focus(); } });
+    </script>
+  </body>
+</html>
