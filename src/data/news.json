@@ -4,27 +4,51 @@
     "category": "Award",
     "title": "DeepConvSurv receives the IEEE BIBM Test of Time Award",
     "summary": "Our BIBM 2016 paper, Deep convolutional neural network for survival analysis with pathological images, is recognized for its lasting research impact.",
-    "href": "https://doi.org/10.1109/BIBM.2016.7822579"
+    "href": "https://doi.org/10.1109/BIBM.2016.7822579",
+    "zh": {
+      "date": "2026 年 12 月",
+      "category": "获奖",
+      "title": "DeepConvSurv 获 IEEE BIBM 时间检验奖",
+      "summary": "这篇发表于 2016 年的论文探索了利用病理图像预测生存风险的方法。"
+    }
   },
   {
     "date": "Jan. 2027",
     "category": "Position",
     "title": "Tenured Associate Professor at BJTU",
-    "summary": "Joined Beijing Jiaotong University as Tenured Associate Professor."
+    "summary": "Joined Beijing Jiaotong University as Tenured Associate Professor.",
+    "zh": {
+      "date": "2027 年 1 月",
+      "category": "任职",
+      "title": "北京交通大学长聘副教授",
+      "summary": "研究方向为医疗人工智能与精准肿瘤学。"
+    }
   },
   {
     "date": "Dec. 2021 - Dec. 2026",
     "category": "Papers",
     "title": "Achievements when worked at DAMO Academy",
     "summary": "Works accepted at Nature Medicine ×3, Annals of Oncology (IF>80), MICCAI ×6, CVPR x2, ICLR, ICCV and in Nature Communications, Radiology: Artificial Intelligence, IJCV, IEEE TMI, TNNLS. Our collaborative study explores large-scale cancer screening and detection through noncontrast CT and artificial intelligence.",
-    "href": "https://www.nature.com/articles/s41591-026-04656-4"
+    "href": "https://www.nature.com/articles/s41591-026-04656-4",
+    "zh": {
+      "date": "2021–2026",
+      "category": "科研",
+      "title": "达摩院期间的肿瘤早筛研究",
+      "summary": "与临床团队合作，探索利用平扫 CT 开展大规模肿瘤筛查，在《Nature Medicine》等期刊发表成果。"
+    }
   },
   {
     "date": "2026",
     "category": "Papers",
     "title": "New work at MICCAI and ICLR",
     "summary": "SOFT investigates organ-level esophageal tumor synthesis; TumorChain explores traceable multimodal reasoning for clinical tumor analysis.",
-    "href": "/publications/"
+    "href": "/publications/",
+    "zh": {
+      "date": "2026 年",
+      "category": "论文",
+      "title": "MICCAI 与 ICLR 研究成果",
+      "summary": "SOFT 聚焦食管肿瘤影像合成，TumorChain 探索可追溯的多模态肿瘤分析。"
+    }
   },
   {
     "date": "2025",

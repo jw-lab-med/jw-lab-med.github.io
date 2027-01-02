@@ -1,0 +1,47 @@
+{
+  "biography": [
+    "<p>姚佳文，北京交通大学长聘副教授。我的研究聚焦两个临床问题：能否从常规体检影像中更早发现癌症？如何结合影像、病理与临床信息，判断患者的预后？</p>",
+    "<p><strong>肿瘤早筛。</strong>我参与平扫 CT 与人工智能相结合的“一扫多查”研究，负责胰腺癌早筛系统 <a href=\"/project/pancreas-project/zh/\">PANDA</a> 和食管癌早筛系统 <a href=\"/project/eso-project/zh/\">EAGLE</a> 的研发。两项成果均以共同第一作者身份发表于《Nature Medicine》（<a href=\"https://www.nature.com/articles/s41591-023-02640-w\">2023</a>、<a href=\"https://www.nature.com/articles/s41591-026-04656-4\">2026</a>）。PANDA 获《人民日报》《纽约时报》报道。EAGLE 在三个国家的 12 家中心开展了验证。</p>",
+    "<p><strong>生存预测。</strong>我和合作者从病理切片中的组织形态出发，探索如何用深度学习预测患者生存风险。早期成果 <a href=\"#bibm-award\">DeepConvSurv</a> 获 IEEE BIBM 时间检验奖。胰腺癌预后研究 DeepPrognosis 入选 MICCAI–Medical Image Analysis 最佳论文专刊，病理全切片研究 DeepAttnMISL 入选《Medical Image Analysis》高被引论文榜单。</p>",
+    "<p>我曾任阿里巴巴达摩院医疗 AI 资深算法专家、美国平安科技研究院（PAII）高级研究科学家。2019 年获美国德克萨斯大学阿灵顿分校计算机科学博士学位，师从 Junzhou Huang 教授。本科及硕士毕业于西安交通大学。</p>",
+    "<p>曾获微软学生挑战赛冠军（2012），两次获得 MICCAI 旅行奖（2015、2016），两次在 MICCAI 作口头报告（2016、2017），并担任 MICCAI 2024、2025 领域主席。</p>"
+  ],
+  "interests": [
+    "医学影像分析",
+    "计算病理",
+    "多模态学习",
+    "精准肿瘤学"
+  ],
+  "education": [
+    {
+      "course": "计算机科学博士，2019",
+      "institution": "德克萨斯大学阿灵顿分校"
+    },
+    {
+      "course": "信息与信号处理硕士，2014",
+      "institution": "西安交通大学"
+    },
+    {
+      "course": "信息工程学士，2011",
+      "institution": "西安交通大学"
+    },
+    {
+      "course": "少年班，2005–2007",
+      "institution": "西安交通大学"
+    }
+  ],
+  "summaries": {
+    "https://doi.org/10.1109/BIBM.2016.7822579": "DeepConvSurv 从病理图像学习患者生存风险，获 2026 年 IEEE BIBM 时间检验奖。",
+    "https://www.nature.com/articles/s41591-026-04656-4": "EAGLE 利用胸部平扫 CT 识别食管癌及癌前病变，研究覆盖三个国家、12 家中心的 80,612 名受试者。",
+    "https://doi.org/10.1016/j.annonc.2026.04.009": "COCA 利用平扫 CT 检测结直肠癌，并在多个国家的临床与筛查队列中验证。",
+    "https://papers.miccai.org/miccai-2026/0945-Paper2223.html": "SOFT 在潜在空间中利用语义信息合成食管肿瘤影像，保留器官的解剖结构。",
+    "https://arxiv.org/abs/2603.05867": "TumorChain 将影像证据与文字推理交替呈现，让临床肿瘤分析过程可追溯。",
+    "https://doi.org/10.1007/s11263-024-02314-1": "通过建模肿瘤与周围组织的空间关系，在术前预测胰腺癌淋巴结转移。",
+    "https://www.nature.com/articles/s41591-023-02640-w": "PANDA 从腹部平扫 CT 中识别胰腺病变，探索大规模胰腺癌早筛。",
+    "https://doi.org/10.1007/978-3-031-16437-8_33": "利用已有的平扫 CT 影像开展食管癌机会性筛查。",
+    "https://doi.org/10.1097/SLA.0000000000005465": "多中心回顾性研究评估了深度学习预测胰腺癌切除术后患者总生存期的能力。",
+    "https://doi.org/10.1016/j.media.2021.102150": "DeepPrognosis 结合动态增强 CT 与肿瘤血管接触信息，术前预测胰腺癌患者的生存预后及手术切缘状态。",
+    "https://pubmed.ncbi.nlm.nih.gov/33947697/": "利用 FDG PET 影像自动预测口咽癌患者的总生存期。",
+    "https://doi.org/10.1016/j.media.2020.101789": "DeepAttnMISL 通过注意力机制汇集病理全切片中不同区域的信息，预测患者生存风险。"
+  }
+}

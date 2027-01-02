@@ -383,3 +383,14 @@ p { margin: 0 0 1rem; }
   .award-copy {padding:24px;}
 }
 @media(max-width:370px) { .award-kicker:before {display:none;} }
+
+.home-language { white-space:nowrap; font-weight:700; font-size:.88rem; color:var(--blue-dark); padding:.4rem .8rem; border-radius:24px; border:1px solid var(--line); text-decoration:none; }
+.home-language:hover { background:var(--mist); }
+:lang(zh-CN) .hero h1 {font-size:clamp(1.85rem,4.2vw,4rem);line-height:1.32;letter-spacing:-.04em;}
+:lang(zh-CN) .biography p {line-height:1.95;}
+:lang(zh-CN) .award-highlight h2 em {font-style:normal;}
+:lang(zh-CN) .section h2 {letter-spacing:0;line-height:1.35;}
+:lang(zh-CN) .recruiting-callout p[lang] {padding:0;border:0;}
+@media(max-width:1100px) { .nav-links a {padding-inline:.44rem;} }
+@media(max-width:960px) { .home-language {order:1;margin-left:auto;} .nav-toggle {order:2;} }
+@media(max-width:520px) { .nav {gap:.45rem;} .nav .brand-sub {display:none;} .home-language {padding:.35rem .6rem;} }
